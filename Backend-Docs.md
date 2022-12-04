@@ -1,5 +1,3 @@
-[TOC]
-
 ## Summary in Blog
 
 * [프레임워크 선정](https://velog.io/@fksk94/golang-%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC-%EC%A0%95%ED%95%98%EB%8A%94-%EA%B3%BC%EC%A0%95)
